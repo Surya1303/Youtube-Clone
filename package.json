@@ -1,5 +1,6 @@
 {
   "name": "youtube-clone",
+  "homepage": "https://Surya1303.github.io/Youtube-Clone/",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -8,6 +9,8 @@
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview"
+    "Predeploy": "npm run build"
+    "deploy" : "gh-pages -d dist"
   },
   "dependencies": {
     "moment": "^2.30.1",
